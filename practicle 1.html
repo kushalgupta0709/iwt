@@ -1,28 +1,16 @@
-                                      Experiment 1 
-
-Aim: 
- Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
-
-Observation:
-
-1. Client–Server Architecture:
-Client–server architecture is a network model where two devices communicate with each other to share information:
-•	Client: The device or application used by the user to ask for information (for example, your web browser).
-•	Server: A powerful computer that stores websites, data, and files, and sends them back to the client when asked.
-2. How HTTP Works:
-•	HTTP Request: When you type a website address (URL) in your browser and press Enter, the browser sends a message to the server asking for that webpage. This message is called an HTTP Request.
-•	HTTP Response: The server finds the webpage and sends it back to your browser along with a status message (like 200 OK if it worked, or 404 Not Found if the page does not exist). This reply is called an HTTP Response.
-Procedure (Steps to Observe HTTP Requests & Responses):
-1.	Open Google Chrome (or any browser).
-2.	Right-click anywhere on the blank page and click Inspect  to open Developer Tools.
-3.	Click on the Network tab at the top of the Developer Tools panel.
-4.	Type any website address in the browser's address bar and press Enter.
-5.	Look at the list of files appearing in the Network tab. Click on the very first item
-6.	Open the Headers tab to see:
-o	General: Request URL, Request Method (GET), and Status Code (200 OK).
-o	Response Headers: Information sent by the server (such as Content-Type, Date, Server).
-o	Request Headers: Information sent by your browser (such as Host, User-Agent, Accept).
-7.	Open the Response tab to see the actual HTML code sent by the server. 
-Result:
-Client–Server Architecture was studied, and HTTP Requests and Responses were successfully observed using Browser Developer Tools.
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client-Server HTTP Experiment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Client-Server Architecture Test</h1>
+    <p>This page demonstrates an HTTP request and response cycle.</p>
+    <button>Click Me</button>
+  </div>
+</body>
+</html>
